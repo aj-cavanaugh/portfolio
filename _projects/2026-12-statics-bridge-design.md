@@ -21,6 +21,8 @@ Loading Conditions:
 kN total vertical load.
 2. The loading must be transferred symmetrically to the two longitudinal trusses.
 3. Include the self-weight of the truss members in your final design verification.
+
+
 In addition, the design must be:
 1. Rigid
 2. Constructed from straight members connected by idealized pin joints.
@@ -32,7 +34,7 @@ $$
 
 
 
-[Read the full thermodynamics report (PDF)]({{ '/assets/thermodynamics-report.pdf' | relative_url }})
+[Read the full report (PDF)]({{ '/assets/thermodynamics-report.pdf' | relative_url }})
 [Read the Assignment (PDF)]({{ '/assets/ENGRD2020_FA26_PortfolioPB (2).pdf' | relative_url }})
 
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
