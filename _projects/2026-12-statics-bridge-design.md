@@ -28,7 +28,20 @@ In addition, the design must be:
 2. Constructed from straight members connected by idealized pin joints.
 3. Symmetrical about the centerline of the bridge.
 
-## Truss Design
+
+## Executive Summary
+add this in at the end
+
+## Initial truss Design
+
+
+## Free Body Diagrams
+
+## Calculations
+
+
+
+
 
 
 $$
