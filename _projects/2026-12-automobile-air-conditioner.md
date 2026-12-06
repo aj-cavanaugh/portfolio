@@ -10,7 +10,7 @@ image: /assets/images/front image.png
 imagealt: Diagram of the automotive refrigeration cycle showing the compressor, condenser, expansion valve, and evaporator.
 
 ---
-For my Cornell thermodynamics project, I analyzed how replacing R-134a with R-1234yf would affect an automotive air-conditioning system. Upon class directions, I held cooling capacity at 6.50 kW and kept the evaporator and condenser temperatures fixed so I could isolate the effect of changing refrigerants.
+For my Cornell thermodynamics portfolio project, I analyzed how replacing R-134a with R-1234yf would affect an automotive air-conditioning system. Upon class directions, I held cooling capacity at 6.50 kW and kept the evaporator and condenser temperatures fixed so I could isolate the effect of changing refrigerants.
 
 Using refrigerant property tables, I calculated the conditions at each point in the cycle. Each kilogram of R-1234yf absorbed less heat in the evaporator, so the system needed 33.7% more refrigerant mass flow to provide the same cooling. At the same compressor speed and volumetric efficiency, that translated to 14.6% more compressor displacement.
 
