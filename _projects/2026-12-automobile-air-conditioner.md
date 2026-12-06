@@ -3,7 +3,7 @@ layout: project
 title: Automotive Air-Conditioning Refrigerant Conversion
 description: Comparison of two automotive refrigerants effect on compressor sizing and cooling performance
 technologies:
-  - Vapor compressor cycle analysis
+  - Vapor compression cycle analysis
   - Refrigerant Property Tables
 featured: true   # change to true to always show this project on your home page
 image: /assets/images/front image.png
