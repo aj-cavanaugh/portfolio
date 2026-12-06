@@ -16,6 +16,15 @@ imagealt: Real-world bridge truss design.
 For a closing project of ENGRD 2020(Statics and Mechanics of Solids), we were asked to design a pedestrian bridge while following parameters shown below. 
 
 ![Design Requirements]({{ '/assets/images/Design-requirements.png' | relative_url }})
+Loading Conditions:
+1. The bridge must support a uniformly distributed pedestrian load equivalent to a 30
+kN total vertical load.
+2. The loading must be transferred symmetrically to the two longitudinal trusses.
+3. Include the self-weight of the truss members in your final design verification.
+In addition, the design must be:
+1. Rigid
+2. Constructed from straight members connected by idealized pin joints.
+3. Symmetrical about the centerline of the bridge.
 
 $$
 \sum F_y = A_y + B_y - P = 0
