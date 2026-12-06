@@ -18,3 +18,4 @@ Using refrigerant property tables, I calculated the conditions at each point in 
 Compressor power rose from 1.79 to 1.98 kW. The expansion valve also had to pass the higher mass flow across a smaller pressure drop, making valve capacity another consideration for the conversion.
 
 [Read the full thermodynamics report (PDF)]({{ '/assets/thermodynamics-report.pdf' | relative_url }})
+[Read the Assignment (PDF)]({{ '/assets/ENGRD2020_FA26_PortfolioPB (2).pdf' | relative_url }})
