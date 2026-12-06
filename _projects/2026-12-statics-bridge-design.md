@@ -37,13 +37,18 @@ add this in at the end
 
 ## Free Body Diagrams
 
+
 ## Calculations
+
 
 ## Material and Cross Section Selections
 
+
 ## Vertical Deflection Calculation
 
+
 ## Iterations
+
 
 ## Final Design and Recommendations
 
