@@ -20,3 +20,5 @@ Compressor power rose from 1.79 to 1.98 kW. The expansion valve also had to pass
 
 [Read the full thermodynamics report (PDF)]({{ '/assets/thermodynamics-report.pdf' | relative_url }})
 [Read the Assignment (PDF)]({{ '/assets/ENGRD2020_FA26_PortfolioPB (2).pdf' | relative_url }})
+
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
