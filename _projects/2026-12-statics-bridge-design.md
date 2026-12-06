@@ -34,6 +34,7 @@ add this in at the end
 
 ## Initial truss Design
 
+![Initial truss design]({{ '/assets/images/Initialtrussdesign.png' | relative_url }})
 
 ## Free Body Diagrams
 
