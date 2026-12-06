@@ -28,6 +28,9 @@ In addition, the design must be:
 2. Constructed from straight members connected by idealized pin joints.
 3. Symmetrical about the centerline of the bridge.
 
+## Truss Design
+
+
 $$
 \sum F_y = A_y + B_y - P = 0
 $$
