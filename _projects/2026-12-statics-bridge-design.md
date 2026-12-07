@@ -41,6 +41,10 @@ add this in at the end
 
 *As shown above, I will be assuming the bridge weight to be zero at this time to assist in material and cross section selection calculations. 
 
+**FBD Results**
+
+![FBDresults]({{ '/assets/images/FBDresults.png' | relative_url }})
+
 ## Calculations
 ![mtdsec1]({{ '/assets/images/mtdsec1.png' | relative_url }})
 ![mtdsec2]({{ '/assets/images/mtdsec2.png' | relative_url }})
@@ -50,6 +54,7 @@ add this in at the end
 ![mtdsecfin]({{ '/assets/images/mtdsecfin.png' | relative_url }})
 
 ## Material and Cross Section Selections
+
 
 
 ## Vertical Deflection Calculation
