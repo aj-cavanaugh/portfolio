@@ -100,6 +100,8 @@ $$
 
 ![jointload2]({{ '/assets/images/jointload2.png' | relative_url }})
 
+**Updated Support Reactions and Member Forces** 
+
 
 ## Vertical Deflection Calculation
 
