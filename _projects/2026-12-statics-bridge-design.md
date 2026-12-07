@@ -94,6 +94,13 @@ $$
 
 ![selfw1]({{ '/assets/images/selfw1.png' | relative_url }})
 
+**Total downward Load at each joint**
+
+![jointload]({{ '/assets/images/jointload.png' | relative_url }})
+
+![jointload2]({{ '/assets/images/jointload2.png' | relative_url }})
+
+
 ## Vertical Deflection Calculation
 
 
