@@ -55,13 +55,14 @@ add this in at the end
 
 ## Material and Cross Section Selections
 
+**Material Properties from textbook**
+
+![materialprops]({{ '/assets/images/materialprops.png' | relative_url }})
+
 **Trials**
 
 ![trials]({{ '/assets/images/trials.png' | relative_url }})
 
-**Material Properties from textbook**
-
-![materialprops]({{ '/assets/images/materialprops.png' | relative_url }})
 
 I will be moving foward with trial 6 material and cross section. 
 
