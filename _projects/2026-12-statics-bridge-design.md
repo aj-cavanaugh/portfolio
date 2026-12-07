@@ -75,10 +75,11 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 ![mtlhand2]({{ '/assets/images/mtlhand2.png' | relative_url }})
 
 
+## Self Weight Calculation
+
+
 ## Vertical Deflection Calculation
 
-
-## Self Weight Calculation
 
 
 ## Final Design and Recommendations
