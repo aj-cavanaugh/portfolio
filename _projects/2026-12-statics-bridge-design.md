@@ -101,7 +101,7 @@ $$
 
 ![selfw1]({{ '/assets/images/selfw1.png' | relative_url }})
 
-**Total downward Load at each joint**
+**Total downward load at each joint**
 
 ![jointload]({{ '/assets/images/jointload.png' | relative_url }})
 
