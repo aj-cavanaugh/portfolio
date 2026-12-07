@@ -77,6 +77,11 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 
 ## Self Weight Calculation
 
+**Before self-weight, the**
+$$
+FS_{min} = 4.91
+$$
+
 **Including self-weight, the**
 $$
 FS_{min} = 4.83
