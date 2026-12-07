@@ -69,7 +69,7 @@ I chose these two materials, and I iterated the cross sectional calculations onl
 
 **I will be moving foward with trial 6 material and cross section.**
 
-Below are a copy of my hand calcualtions for both trial 1 and 2.
+Below are a copy of my hand calculations for both trial 1 and 2.
 
 ![mtlhand1]({{ '/assets/images/mtlhand1.png' | relative_url }})
 ![mtlhand2]({{ '/assets/images/mtlhand2.png' | relative_url }})
