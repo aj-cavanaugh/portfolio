@@ -65,7 +65,7 @@ add this in at the end
 
 
 
-I chose these two materials, and I iterated the cross sectional calculations online. Eventually, it was shown that aluminum was the better option due to it being so much less dense with similar yield strength.
+I chose these two materials, and I iterated the cross sectional calculations online. Eventually, it was shown that aluminum was the better option due to it being so much less dense with similar yield strength. Trial 6 was the lightest design to pass the FS test.
 
 **I will be moving foward with trial 6 material and cross section.**
 
