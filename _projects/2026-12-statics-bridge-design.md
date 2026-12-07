@@ -88,9 +88,7 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 
 
 
-$$
-\sum F_y = A_y + B_y - P = 0
-$$
+
 
 
 
