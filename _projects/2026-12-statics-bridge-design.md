@@ -70,6 +70,9 @@ I chose these two materials, and I iterated the cross sectional calculations onl
 
 Below are a copy of my hand calcualtions for both trial 1 and 2.
 
+![mtlhand1]({{ '/assets/images/mtlhand1.png' | relative_url }})
+![mtlhand2]({{ '/assets/images/mtlhand2.png' | relative_url }})
+
 
 ## Vertical Deflection Calculation
 
