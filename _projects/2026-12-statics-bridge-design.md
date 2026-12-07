@@ -55,6 +55,19 @@ add this in at the end
 
 ## Material and Cross Section Selections
 
+**Trials**
+
+![trials]({{ '/assets/images/trials.png' | relative_url }})
+
+**Material Properties from textbook**
+
+![materialprops]({{ '/assets/images/materialprops.png' | relative_url }})
+
+I will be moving foward with trial 6 material and cross section. 
+
+I chose these two materials, and I iterated the cross sectional calculations online. Eventually, it was shown that aluminum was the better option due to it being so much less dense with similar yield strength.
+
+Below are a copy of my hand calcualtions for both trial 1 and 2.
 
 
 ## Vertical Deflection Calculation
