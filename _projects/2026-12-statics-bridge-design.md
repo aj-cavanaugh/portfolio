@@ -121,12 +121,29 @@ $$
 
 ## Vertical Deflection Calculation
 
+**The total vertical deflection is**
+$$
+\delta_b = 14.574 mm 
+$$
+
+**This passes the requirement of < 25.00 mm**
+
+This was calculated with the "Unit Load" method
+![deflect1]({{ '/assets/images/deflect1.png' | relative_url }})
+![unitload1]({{ '/assets/images/unitload1.png' | relative_url }})
+![deflect2]({{ '/assets/images/deflect2.png' | relative_url }})
+
+
+
 
 
 ## Final Design and Recommendations
 
+For my final design, I have landed on a two symmetrical 4-panel Pratt Trusses spanning 12.0 m and with a height of 2.5 m. The required bridge width is 2.0 m. All members use 6061 - T6 Aluminum square hollow sections that are 25.0 x 25.0 mm with 2.0 mm thick walls. Using these dimensions and materials, the factor of safety was 4.83 when self weight was included. The maximum vertical deflection at the center was 14.57 mm. These calculations included self weight and passed all neccesary checks while ignoring deck mass, pin mass, and any other parts that may be included, buckling was ignored at the professors direction.
 
+**Final Diagram**
 
+![finaldesign]({{ '/assets/images/finaldesign.png' | relative_url }})
 
 
 
