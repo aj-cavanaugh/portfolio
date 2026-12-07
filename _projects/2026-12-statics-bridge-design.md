@@ -77,6 +77,13 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 
 ## Self Weight Calculation
 
+**Including self-weight, the**
+$$
+FS_{min} = 4.83
+$$
+
+**Calculations**
+
 Each member's weight is calculated using:
 $$
 W_i = \rho A L_i g
@@ -102,7 +109,10 @@ $$
 
 **Updated Support Reactions and Member Forces** 
 
+![membcalcfin]({{ '/assets/images/membcalcfin.png' | relative_url }})
 
+![sscalcs1]({{ '/assets/images/sscalcs1.png' | relative_url }})
+![sscalcs2]({{ '/assets/images/sscalcs2.png' | relative_url }})
 
 ## Vertical Deflection Calculation
 
