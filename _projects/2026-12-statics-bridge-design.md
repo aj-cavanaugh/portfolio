@@ -78,7 +78,7 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 ## Vertical Deflection Calculation
 
 
-## Iterations
+## Self Weight Calculation
 
 
 ## Final Design and Recommendations
