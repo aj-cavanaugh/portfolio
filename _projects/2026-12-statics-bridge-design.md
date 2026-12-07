@@ -37,10 +37,16 @@ add this in at the end
 ![Initial truss design]({{ '/assets/images/Initialtrussdesign.png' | relative_url }})
 
 ## Free Body Diagrams
+![FBDimage]({{ '/assets/images/FBDimage.png' | relative_url }})
 
+*As shown above, I will be assuming the bridge weight to be zero at this time to assist in material and cross section selection calculations. 
 
 ## Calculations
+![mtdsec1]({{ '/assets/images/mtdsec1.png' | relative_url }})
+![mtdsec2]({{ '/assets/images/mtdsec2.png' | relative_url }})
 
+**Summary Table**
+![mtdsecfin]({{ '/assets/images/mtdsecfin.png' | relative_url }})
 
 ## Material and Cross Section Selections
 
