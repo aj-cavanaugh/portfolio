@@ -77,6 +77,14 @@ Below are a copy of my hand calculations for both trial 1 and 2.
 
 ## Self Weight Calculation
 
+Each member's weight is calculated using:
+W_i = \rho A L_i g
+
+For aluminum from trial 6:
+/rho = 2710 kg/m^3
+A = .000184 m^2
+
+![selfw1]({{ '/assets/images/selfw1.png' | relative_url }})
 
 ## Vertical Deflection Calculation
 
