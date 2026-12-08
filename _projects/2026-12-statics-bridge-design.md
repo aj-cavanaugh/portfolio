@@ -38,8 +38,9 @@ After several iterations and calculations, I have decided to propose:
 - All members composed of 6061 - T6 Aluminum
 - Cross Section: 25.0 x 25.0 mm hollow squares, with wall thickness = 2.0 mm
 
-Factor of Safety = 4.83
-Maximum deflection = 14.87 m
+**Factor of Safety** = 4.83
+
+**Maximum deflection** = 14.87 m
 
 ## Initial truss Design
 
