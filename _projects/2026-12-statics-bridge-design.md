@@ -32,7 +32,7 @@ In addition, the design must be:
 ## Executive Summary
 
 After several iterations and calculations, I have decided to propose:
-- 4 panel Platt Truss
+- 4 panel Pratt Truss
 - 2.5 m height
 - 12.0 m span
 - All members composed of 6061 - T6 Aluminum
@@ -40,7 +40,7 @@ After several iterations and calculations, I have decided to propose:
 
 **Factor of Safety** = 4.83
 
-**Maximum deflection** = 14.87 m
+**Maximum deflection** = 14.87 mm
 
 ## Initial truss Design
 
