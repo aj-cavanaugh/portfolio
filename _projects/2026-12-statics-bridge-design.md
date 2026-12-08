@@ -38,6 +38,8 @@ After several iterations and calculations, I have decided to propose:
 - All members composed of 6061 - T6 Aluminum
 - Cross Section: 25.0 x 25.0 mm hollow squares, with wall thickness = 2.0 mm
 
+**Bridge Weight** = 41.01 kg
+
 **Factor of Safety** = 4.83
 
 **Maximum deflection** = 14.87 mm
@@ -149,7 +151,7 @@ This was calculated with the "Unit Load" method
 
 ## Final Design and Recommendations
 
-For my final design, I have landed on a two symmetrical 4-panel Pratt Trusses spanning 12.0 m and with a height of 2.5 m. The required bridge width is 2.0 m. All members use 6061 - T6 Aluminum square hollow sections that are 25.0 x 25.0 mm with 2.0 mm thick walls. Using these dimensions and materials, the factor of safety was 4.83 when self weight was included. The maximum vertical deflection at the center was 14.57 mm. These calculations included self weight and passed all neccesary checks while ignoring deck mass, pin mass, and any other parts that may be included, buckling was ignored at the professors direction.
+For my final design, I have landed on a two symmetrical 4-panel Pratt Trusses spanning 12.0 m and with a height of 2.5 m. The Pratt Truss configuration provides a symmetric, triangular design that makes method of joints calculations simple and allows the diagonal beams to be in tension. The required bridge width is 2.0 m. All members use 6061 - T6 Aluminum square hollow sections that are 25.0 x 25.0 mm with 2.0 mm thick walls. Using these dimensions and materials, the factor of safety was 4.83 when self weight was included. The maximum vertical deflection at the center was 14.57 mm. These calculations included self weight and passed all neccesary checks while ignoring deck mass, pin mass, and any other parts that may be included, buckling was ignored at the professors direction.
 
 **Final Diagram**
 
