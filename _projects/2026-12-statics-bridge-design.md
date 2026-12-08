@@ -36,6 +36,7 @@ After several iterations and calculations, I have decided to propose:
 - 2.5 m height
 - 12.0 m span
 - All members composed of 6061 - T6 Aluminum
+- Cross Section: 25.0 x 25.0 mm hollow squares, with wall thickness = 2.0 mm
 
 Factor of Safety = 4.83
 Maximum deflection = 14.87 m
