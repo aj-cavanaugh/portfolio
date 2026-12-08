@@ -163,7 +163,7 @@ For my final design, I have landed on a two symmetrical 4-panel Pratt Trusses sp
 
 
 
-[Read the Assignment (PDF)]({{ '/assets/ENGRD2020_FA26_PortfolioPB (2).pdf' | relative_url }})
+[Read the Assignment (PDF)]({{ '/assets/ENGRD2020_FA26_PortfolioPB (2).pdf' | relative_url }}) |
 [Calculations Spreadsheet (xlsx)]({{ '/assets/PortfolioCalculation.xlsx' | relative_url }})
 
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
