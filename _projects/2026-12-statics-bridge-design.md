@@ -156,7 +156,7 @@ For my final design, I have landed on a two symmetrical 4-panel Pratt Trusses sp
 **Final Diagram**
 
 ![finaldesign]({{ '/assets/images/finaldesign.png' | relative_url }})
-
+^Two of these trusses spaced by 2.0 m
 
 
 
